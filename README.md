@@ -1,3 +1,5 @@
+![Cristiano Mendes — Multimedia Designer](./banner-github.png)
+
 # Cristiano Mendes
 
 ### Multimedia Designer · UX/UI Designer · Front-End & Mobile Development
