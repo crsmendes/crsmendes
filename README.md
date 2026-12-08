@@ -1,9 +1,5 @@
 ![Cristiano Mendes — Multimedia Designer](./banner-github.png)
 
-# Cristiano Mendes
-
-### Multimedia Designer · UX/UI Designer · Front-End & Mobile Development
-
 > Connecting design, creativity and technology to build meaningful digital experiences.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/crsmendes/)
