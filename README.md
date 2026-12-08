@@ -11,9 +11,22 @@
 
 ## About Me
 
-I'm a Multimedia Designer based in Coimbra, Portugal, currently completing my Bachelor's degree in Communication and Multimedia Design.
+I'm a Multimedia Designer based in Coimbra, Portugal, currently in the final year of my Bachelor's degree in Communication and Multimedia Design at the Coimbra School of Education (ESEC), Polytechnic University of Coimbra.
 
-With a technical background in Programming Technologies and Information Systems, I combine visual design, user experience and programming to create functional, intuitive and engaging digital solutions.
+My academic background is complemented by technical training in Programming Technologies and Information Systems.
+
+I combine design, communication and technology to create functional, intuitive and visually engaging digital experiences, with a particular interest in UX/UI Design, Web Design, Front-End Development and Mobile App Development.
+
+## Education
+
+**Bachelor's Degree in Communication and Multimedia Design**
+- Coimbra School of Education (ESEC)
+- Polytechnic University of Coimbra
+- Third year — Degree in progress
+
+**Complementary Technical Training**
+- Programming Technologies and Information Systems — IEFP
+- Systems and Database Administration
 
 ## Areas of Interest
 
