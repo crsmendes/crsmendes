@@ -1,4 +1,4 @@
-# Cristiano Semedo Mendes
+# Cristiano Mendes
 
 ### Multimedia Designer · UX/UI Designer · Front-End & Mobile Development
 
